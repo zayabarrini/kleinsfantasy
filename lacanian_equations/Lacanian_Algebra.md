@@ -99,7 +99,11 @@
 Ⱥ: Sujeito dividido
 Ɣ, ʝ: Will-to-Jouissance, Vontade de gozo
 œ, ȸ, ȹ, Ϟ: Plus-de-jouir
-ɗ, ɥ, ʐ, ʮ, Ϡ, ϡ, Ђ, Ҙ: Destruction
-ɥ, ɯ, ɰ, ҁ: Podre, resto, infecção, parasita
+ɗ, ɥ, ʐ, ʮ, Ϡ, ϡ, Ђ, Ҙ: Destruction, Decay
+ɥ, ɯ, ɰ, ҁ: Podre, resto, infecção, parasita, corrosion, decay
+ℑ: Sublimation operator
+: Filter, Filtering, Lens
 
 https://mirrors.ibiblio.org/pub/mirrors/CTAN/macros/xetex/latex/xecjk/xunicode-symbols.pdf
+
+
