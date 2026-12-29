@@ -1,3 +1,43 @@
+🪾: Descendentional tree
+🍚: Topological Fertility
+
+# Abuse
+
+Ⱥ: Sujeito dividido
+Ɣ, ʝ: Will-to-Jouissance, Vontade de gozo, Estupro
+œ, ȸ, ȹ, Ϟ: Plus-de-jouir
+ɗ, ɥ, ʐ, ʮ, Ϡ, ϡ, Ђ, Ҙ, ⚔☠️: Destruction, Decay
+ɥ, ɯ, ɰ, ҁ: Podre, resto, infecção, parasita, corrosion, decay
+ℑ: Sublimation operator, Transfer Operator
+ℌ: Hilflosikeit, Abuse
+▹ or ▶: Filter, Filtering, Lens
+L★, 𝓜: matrilinear
+L⧫, : patrilinear
+
+🪾: Descendentional tree
+🍚: Topological Fertility
+
+Gozo na linhagem não elaborado, Transmissão do Gozo
+
+🍚🪾➰☠️🪾⚔
+
+Cena analítica
+Secretário do alienado, provedor do alienado, interface de abuso. 
+Cena tóxica.
+Dificuldade com laço social, fantasia social, trocas sociais.
+Estupro e assassinato na linhagem familiar
+
+Futuro de la criatura
+Dejada de la mano del creador
+Donde se mantiene el creado
+Goce Transexualista
+
+Imagen de la criatura, criaturas de la palavra
+
+https://mirrors.ibiblio.org/pub/mirrors/CTAN/macros/xetex/latex/xecjk/xunicode-symbols.pdf
+https://www.canva.com/design/DAG3E0oJdk0/mWmJQ9CeRoCkOsxSDDY9fQ/edit?ui=e30
+
+
 # 🧠 Enhanced Lacanian Equations
 
 ## Original Equations
@@ -94,16 +134,3 @@
 
 ### l_scheme_full
 ![l_scheme_full](l_scheme_full.svg)
-
-
-Ⱥ: Sujeito dividido
-Ɣ, ʝ: Will-to-Jouissance, Vontade de gozo
-œ, ȸ, ȹ, Ϟ: Plus-de-jouir
-ɗ, ɥ, ʐ, ʮ, Ϡ, ϡ, Ђ, Ҙ: Destruction, Decay
-ɥ, ɯ, ɰ, ҁ: Podre, resto, infecção, parasita, corrosion, decay
-ℑ: Sublimation operator
-: Filter, Filtering, Lens
-
-https://mirrors.ibiblio.org/pub/mirrors/CTAN/macros/xetex/latex/xecjk/xunicode-symbols.pdf
-
-
